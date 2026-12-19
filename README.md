@@ -8,18 +8,20 @@ storage, and a service layer for business rules. No database or API is required.
 
 ```text
 library_lending_service/
-├── models.py                 # Book, Copy, and Loan dataclasses
-├── store.py                  # Repository interfaces and in-memory repositories
-├── library_service.py        # Checkout, return, and overdue business logic
-├── tests/
-│   └── test_library_service.py
-└── README.md
+├── models.py
+├── store.py
+├── library_service.py
+├── requirements.txt
+├── .gitignore
+├── README.md
+└── tests/
+    └── test_library_service.py
 ```
 
 ## Requirements
 
-- Python 3.10 or newer
-- pytest
+  - Python 3.10 or newer
+  - pytest
 
 Install pytest:
 
@@ -32,7 +34,7 @@ python -m pip install pytest
 Run from the project root:
 
 ```bash
-pytest -v
+py -m pytest -v
 ```
 
 ## Basic usage
